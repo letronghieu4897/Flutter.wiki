@@ -1,1 +1,385 @@
-Welcome to the Flutter wiki!
+![FLUTTER](http://deeziner.com/wp-content/uploads/2016/03/desert_nights_by_maria_shanina_free.png)
+# FLUTTER
+### [Go Footer](#footer)
+- **[1.Setup for MacOS](#1-setup-for-macos)**
+- **[2.Config for Android Studio](#2-config-for-android-studio)**
+- **[3.Android studio not load device](#3-android-studio-not-load-device)**
+- **[4.Widget and Assets](#4-widget-and-assets)**
+- **[5.Add App icon](#5-add-app-icon)**
+- **[6.Debug using DevTool](#6-debug-using-devtool)**
+- **[7.Install new package](#7-install-new-package)**
+- **[8.Basic element](#8-basic-element)**
+     - **StatelessWidget**
+     - **StatefulWidget**
+     - **children: <Widget>[]**
+     - **Card()**
+     - **Expanded**
+     - **Material appBar**
+     - **Navigation Drawer**
+     - **Floating action button**
+     - **Material theme color**
+     - **Body**
+     - **TextField**
+     - **Checkbox**
+     - **Radio Button**
+     - **Listview Items**
+     - **ListView add**
+
+***
+***
+## 1. Setup for MacOS
+```php
+INSTALL FLUTTER
+```
+- Download Flutter folder
+
+- vim ~/.bash_profile 
+  - export PATH="$PATH:/Users/hieu1511010/Documents/flutter/bin"
+    - /Users/hieu1511010/Documents : Path to folder flutter.
+
+- source ~/.bash_profile
+
+- flutter --version
+
+- **[LINK DOWNLOAD FLUTTER](https://flutter.dev/docs/get-started/install/macos)**
+
+- **[LINK INSTRUCTION INSTALL](https://www.youtube.com/watch?v=hL7pkX1Pfko)**
+
+```php
+SETUP FOR ANDROID
+``` 
+- **Android studio > Configure > Preferences > Plugin > Install Flutter > Restart android studio**
+- **Android studio > Start a new flutter project > Open visual device > Run build**
+
+```php
+SETUP FOR iOS
+```
+-  sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer
+-  sudo xcodebuild -runFirstLaunch
+
+***
+***
+
+## 2 Config for Android Studio
+```php
+CONFIG
+```
+- | 1 | File-> Settings (ctrl+alt+s)
+- | 2 | Languages and Frameworks -> Dart
+- | 3 | Check "Enable Dart support for the project..."
+- | 4 | In "Dart SDK path" click in "..." and navigate to flutter SDK directory. Under that directory you'll find "bin/cache/dart-sdk". This is the dart sdk path you should use.
+- | 5 | Click "Apply"
+- | 6 | Close the project and open it again (sometimes you need this step, sometimes doesn't)
+
+***
+***
+
+## 3. Android studio not load device
+- Reinstall Flutter
+
+***
+***
+
+## 4. Widget and Assets
+```php
+1. MAIN FILE
+```
+```dart
+import 'package:flutter/material.dart';
+
+void main() => runApp(
+      MaterialApp(
+        home: Scaffold(
+          backgroundColor: Colors.orange[50],
+          appBar: AppBar(
+            title: Text('Createappnow'),
+            backgroundColor: Colors.deepOrange,
+          ),
+          body: Center(
+            child: Image(
+              image: NetworkImage(
+                  'https://cdn.pixabay.com/test.jpg'),
+            ),
+          ),
+        ),
+      ),
+    );
+```
+- Add comma behind the widget
+
+```php
+2. ASSETS FILE - IMAGES
+```
+- **Open pubspec.yaml**
+```php
+#ADD 
+assets:
+    - images/
+```
+- **Create a folder images in root and add image inside.**
+- **Using it** 
+```php
+Image(image: AssetImage('images/fox.png'),),
+```
+***
+***
+
+## 5. Add App icon
+```php
+1. FOR ANDROID
+```
+```php
+https://appicon.co/
+```
+- **1. Go to [appicon.co](https://appicon.co/) to generate icon for app**
+- **2. android/app/src/main/res > right click > Reveal in Finder**
+- **3. Replace by source generate from [1]**
+
+```php
+2. FOR IOS
+```
+- **1. ios/Runner/Assets.xcassets > right click > Reveal in Finder**
+- **2. Replace Assets.xcassets by source generate from [1]**
+
+
+```php
+3. Adjust icon for app ANDROID
+```
+- **android/app/src/main/res > right click > New > Image Asset**
+
+***
+***
+
+## 6. Debug using DevTool
+```php
+1 ANDROID STUDIO
+```
+- **Command + Shift + A > Search DevTool**
+
+***
+***
+
+## 7. Install new package
+```php
+STEP BY STEP
+```
+- **Open pubspec.yaml file**
+- **Insert dependencies**
+```php
+#EXAMPLE
+
+dependencies:
+  random_color: ^1.0.3
+```
+- **Run by CLI  $flutter pub get**
+- **If has error Flutter running... REMOVE .package file and rebuild**
+
+***
+***
+
+## 8. Basic element
+```php
+1 StatelessWidget
+```
+```dart
+class MyStatelessWidget extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Container(),
+    );
+  }
+}
+```
+*****
+```php
+2 StatefulWidget
+```
+```dart
+class MyStatefulWidget extends StatefulWidget {
+  @override
+  _MyStatefulWidgetElement createState() =>
+      _MyStatefulWidgetElement();
+}
+class _MyStatefulWidgetElement extends State<MyStatefulWidget> {
+  @override
+  Widget build(BuildContext context) {
+    return Container()
+    );
+  }
+}
+```
+*****
+```php
+3 MULTIPLE ELEMENTS
+```
+```dart
+children: <Widget>[]
+```
+*****
+```php
+4 CARDS
+```
+```dart
+Cart()
+```
+*****
+```php
+5. EXPANDED
+```
+```dart
+Expanded()
+```
+*****
+```php
+6 MATERIAL APPBAR
+```
+```dart
+return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: Scaffold(
+        appBar: AppBar(),
+      ),
+);
+```
+*****
+```php
+7 NAVIGATION DRAWER
+```
+```dart
+/* BELOW AppBar */
+drawer: Drawer()
+```
+*****
+```php
+8 FLOATING ACTION BUTTON
+```
+```dart
+/* Inside Scaffold (1 level) */
+floatingActionButton: FloatingActionButton(),
+```
+*****
+```php
+9 MATERIAL THEME COLOR
+```
+```dart
+/* SAME LEVEL with home. Inside MaterialApp (1 level) */
+theme: ThemeData(
+    primaryColor: Colors.deepOrangeAccent,
+    accentColor: Colors.deepOrangeAccent,
+    brightness: Brightness.dark,
+),
+```
+*****
+```php
+10 BODY
+```
+```dart
+/* Inside Scaffold*/
+body: 
+```
+*****
+```php
+11 TextField
+```
+```dart
+TextField(
+  decoration: InputDecoration(
+    icon: Icon(Icons.security),
+    hintText: "Password",
+  ),
+  onChanged: (input) {
+    print(input);
+  },
+),
+```
+*****
+```php
+12 Checkbox
+```
+```dart
+/* DECLARE on class : bool checkInput = false; */
+
+Checkbox(
+  value: checkInput,
+  onChanged: (bool value) {
+    setState(() {
+      checkInput = value;
+    });
+  },
+),
+```
+*****
+```php
+13 Radio Button
+```
+```dart
+/* DECLARE gender on class : int gender = 1;*/
+ButtonBar(
+  children: <Widget>[
+    Radio(
+      value: 1,
+      groupValue: gender,
+      onChanged: (int value) {
+        setState(() {
+          gender = value,
+        });
+      },
+    ),
+    Radio(
+      value: 2,
+      groupValue: gender,
+      onChanged: (int value) {
+        setState(() {
+          gender = value,
+        });
+      },
+    ),
+  ],
+)
+```
+*****
+```php
+14 Routing
+```
+```dart
+/* BUTTON */
+
+actions: <Widget>[
+  IconButton(
+      icon: Icon(Icons.arrow_back_ios),
+      onPressed: () {
+        Navigator.pushNamed(context, '/back');
+      }),
+  IconButton(
+    icon: Icon(Icons.arrow_forward_ios),
+    onPressed: () {
+      Navigator.pushNamed(context, '/next');
+    },
+  )
+],
+```
+```dart
+/* inside MaterialApp (1 level) */
+ routes: <String, WidgetBuilder>{
+        "/back": (BuildContext context) => BackScreen() //is Widget,
+        "/next": (BuildContext context) => NextScreen() //is Widget,
+      },
+```
+*****
+```php
+15 Listview Item
+```
+```dart
+
+```
+*****
+```php
+16 ListView add
+```
+```dart
+
+```
+***
+***
+# Footer
+### [Go Header](#flutter)
