@@ -24,7 +24,11 @@
      - **Radio Button**
      - **Listview Items**
      - **ListView add**
-- **[9.Navigation and routing](#9-navigation-and-routing)**
+
+- **[9.Some typs](#9-some-typs)**
+     - **1. Add padding between chilren widget in column**
+     - **2. Using color HEX**
+     - **3. Full width parent widget**
 
 ***
 ***
@@ -379,6 +383,50 @@ actions: <Widget>[
 ```
 ```dart
 
+```
+
+## 9. Some typs
+### 1. Add padding between chilren widget in column
+```dart
+WAY 1 : USING SizedBox()
+```
+```dart
+Column(
+  children: <Widget>[
+FirstWidget(),
+SizedBox(height: 100),
+SecondWidget(),
+  ]
+) 
+```
+*****
+```dart
+WAY 2 : USING Padding()
+```
+```dart
+Column(
+  children: <Widget>[
+  Padding(
+    padding: EdgeInsets.all(8.0),
+    child: Text('Hello World!'),
+  ),
+  Padding(
+    padding: EdgeInsets.all(8.0),
+    child: Text('Hello World2!'),
+  )
+]);
+```
+
+### 2.Using color HEX
+```dart
+// [0xFF + HEX] 
+
+const color = const Color(0xFFB74093);
+```
+
+### 3.Full width parent widget
+```dart
+width: double.infinity
 ```
 ***
 ***
