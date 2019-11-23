@@ -29,6 +29,7 @@
      - **1. Add padding between chilren widget in column**
      - **2. Using color HEX**
      - **3. Full width parent widget**
+     - **4. Add space between chilren element row**
 
 - **[10.Add custom font](#10-add-custom-font)**
 
@@ -430,6 +431,31 @@ const color = const Color(0xFFB74093);
 ```dart
 width: double.infinity
 ```
+
+### 4. Add space between chilren element row
+```dart
+Row(
+  mainAxisAlignment: MainAxisAlignment.center,
+  children: <Widget>[
+    IconButton(
+      icon: Icon(
+        Icons.shop,
+        color: Colors.black,
+      ),
+      color: Colors.black,
+    ),
+    Spacer(), << = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+    IconButton(
+      icon: Icon(
+        Icons.tab,
+        color: Colors.black,
+      ),
+      color: Colors.black,
+    ),
+  ],
+),
+```
+
 
 ## 10. Add custom font
 ```dart
