@@ -31,6 +31,7 @@
      - **3. Full width parent widget**
      - **4. Add space between children element row**
      - **5. Get width of device**
+     - **6. Move element of Column to left**
 
 - **[10.Add custom font](#10-add-custom-font)**
 - **[11.Banner Slider](#11-banner-slider)**
@@ -459,6 +460,11 @@ Row(
 ### 5. Get width of device
 ```dart 
 width: MediaQuery.of(context).size.width * 0.8,
+```
+
+### 6. Move element of Column to left
+```dart
+crossAxisAlignment: CrossAxisAlignment.start,
 ```
 
 ## 10. Add custom font
