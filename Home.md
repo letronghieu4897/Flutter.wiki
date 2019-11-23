@@ -33,7 +33,7 @@
      - **5. Get width of device**
 
 - **[10.Add custom font](#10-add-custom-font)**
-
+- **[11.Banner Slider](#11-banner-slider)**
 ***
 ***
 ## 1. Setup for MacOS
@@ -483,6 +483,11 @@ Text(
     fontFamily: 'DancingScript',
   ),
 )
+```
+*****
+## 11. Banner Slider
+```dart
+
 ```
 ***
 ***
