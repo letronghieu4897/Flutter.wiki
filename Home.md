@@ -35,6 +35,8 @@
 
 - **[10.Add custom font](#10-add-custom-font)**
 - **[11.Banner Slider](#11-banner-slider)**
+- **[12.ERRORS](#12-errors)**
+     - **1. Error when install new package**
 ***
 ***
 ## 1. Setup for MacOS
@@ -504,6 +506,22 @@ Text(
 ## 11. Banner Slider
 ```dart
 
+```
+
+## 12. Errors
+### 1. Error when install new package
+```dart
+The 'flutter' tool you are currently running is from a different Flutter reposit
+```
+```dart
+flutter channel (result: *beta)       // CHECK CHANNEL (BRANCH on GIT)
+cd [PATH TO SOURCE flutter root] : example : Documents/flutter/
+cd flutter
+git checkout beta 
+flutter update-packages
+cd flutter/examples/flutter_gallery
+flutter run
+flutter upgrade
 ```
 ***
 ***
