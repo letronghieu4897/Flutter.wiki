@@ -29,7 +29,8 @@
      - **1. Add padding between chilren widget in column**
      - **2. Using color HEX**
      - **3. Full width parent widget**
-     - **4. Add space between chilren element row**
+     - **4. Add space between children element row**
+     - **5. Get width of device**
 
 - **[10.Add custom font](#10-add-custom-font)**
 
@@ -455,7 +456,10 @@ Row(
   ],
 ),
 ```
-
+### 5. Get width of device
+```dart 
+width: MediaQuery.of(context).size.width * 0.8,
+```
 
 ## 10. Add custom font
 ```dart
