@@ -30,6 +30,8 @@
      - **2. Using color HEX**
      - **3. Full width parent widget**
 
+- **[10.Add custom font](#10-add-custom-font)**
+
 ***
 ***
 ## 1. Setup for MacOS
@@ -427,6 +429,30 @@ const color = const Color(0xFFB74093);
 ### 3.Full width parent widget
 ```dart
 width: double.infinity
+```
+
+## 10. Add custom font
+```dart
+1. pubspec.yaml
+```
+```dart
+flutter:
+  fonts:
+  - family: DancingScript     
+    fonts:
+    - asset: assets/dancing_script.ttf
+```
+*****
+```dart 
+2. Using it
+```
+```dart
+Text(
+  'Hello world',
+  style: TextStyle(
+    fontFamily: 'DancingScript',
+  ),
+)
 ```
 ***
 ***
