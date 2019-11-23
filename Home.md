@@ -76,7 +76,7 @@ CONFIG
 - | 1 | File-> Settings (ctrl+alt+s)
 - | 2 | Languages and Frameworks -> Dart
 - | 3 | Check "Enable Dart support for the project..."
-- | 4 | In "Dart SDK path" click in "..." and navigate to flutter SDK directory. Under that directory you'll find "bin/cache/dart-sdk". This is the dart sdk path you should use.
+- | 4 | In "Dart SDK path" click in "..." and navigate to flutter SDK directory. Under that directory you'll find "bin/cache/dart-sdk". This is the dart sdk path you should use. (LINK TO FLUTTER SOURCE : example /Users/hieu1511010/Documents/flutter not include /bin)
 - | 5 | Click "Apply"
 - | 6 | Close the project and open it again (sometimes you need this step, sometimes doesn't)
 
