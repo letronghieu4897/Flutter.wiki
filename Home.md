@@ -463,18 +463,28 @@ width: MediaQuery.of(context).size.width * 0.8,
 
 ## 10. Add custom font
 ```dart
-1. pubspec.yaml
+1. Download custom font
+```
+- **[http://fluttericon.com/](http://fluttericon.com/)**
+
+- copy file **.dart**  and paste into **/lib((
+
+- copy file **.ttf** and paste into **assets**
+
+******
+```dart
+2. pubspec.yaml
 ```
 ```dart
 flutter:
   fonts:
-  - family: DancingScript     
+  - family: DancingScript     //Name create when download font on fluttericon.com
     fonts:
     - asset: assets/dancing_script.ttf
 ```
 *****
 ```dart 
-2. Using it
+3. Using it
 ```
 ```dart
 Text(
