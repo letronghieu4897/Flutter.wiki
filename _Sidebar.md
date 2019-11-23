@@ -1,11 +1,11 @@
-- **[1.Setup for MacOS](#1-setup-for-macos)**
-- **[2.Config for Android Studio](#2-config-for-android-studio)**
-- **[3.Android studio not load device](#3-android-studio-not-load-device)**
-- **[4.Widget and Assets](#4-widget-and-assets)**
-- **[5.Add App icon](#5-add-app-icon)**
-- **[6.Debug using DevTool](#6-debug-using-devtool)**
-- **[7.Install new package](#7-install-new-package)**
-- **[8.Basic element](#8-basic-element)**
+- **[1.Setup for MacOS](https://github.com/letronghieu4897/Flutter/wiki#1-setup-for-macos)**
+- **[2.Config for Android Studio](https://github.com/letronghieu4897/Flutter/wiki#2-config-for-android-studio)**
+- **[3.Android studio not load device](https://github.com/letronghieu4897/Flutter/wiki#3-android-studio-not-load-device)**
+- **[4.Widget and Assets](https://github.com/letronghieu4897/Flutter/wiki#4-widget-and-assets)**
+- **[5.Add App icon](https://github.com/letronghieu4897/Flutter/wiki#5-add-app-icon)**
+- **[6.Debug using DevTool](https://github.com/letronghieu4897/Flutter/wiki#6-debug-using-devtool)**
+- **[7.Install new package](https://github.com/letronghieu4897/Flutter/wiki#7-install-new-package)**
+- **[8.Basic element](https://github.com/letronghieu4897/Flutter/wiki#8-basic-element)**
      - **StatelessWidget**
      - **StatefulWidget**
      - **children: <Widget>[]**
@@ -22,12 +22,12 @@
      - **Listview Items**
      - **ListView add**
 
-- **[9.Some typs](#9-some-typs)**
+- **[9.Some typs](https://github.com/letronghieu4897/Flutter/wiki#9-some-typs)**
      - **1. Add padding between chilren widget in column**
      - **2. Using color HEX**
      - **3. Full width parent widget**
      - **4. Add space between children element row**
      - **5. Get width of device**
 
-- **[10.Add custom font](#10-add-custom-font)**
+- **[10.Add custom font](https://github.com/letronghieu4897/Flutter/wiki#10-add-custom-font)**
 
