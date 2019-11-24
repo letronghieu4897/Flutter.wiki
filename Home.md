@@ -51,6 +51,7 @@
      - **2. Static Function**
      - **3. Setter/Getter**
      - **4. Inherit**
+     - **5. Override operator**
 
 ***
 ***
@@ -712,7 +713,14 @@ super using as this.
 - this use for current class
 - super use for parent class
 ```
-***
-***
-# Footer
+
+### - **5. Override Operator**
+**+, -, *, [] ... Can be override**
+```dart
+Product operator + (Product p) => new Product(this.quantity + p.quantity);
+
+// Set meaning of Operator when we plus Product with Product object
+```
 ### [Go Header](#flutter)
+
+# Footer
