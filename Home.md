@@ -1,6 +1,9 @@
 ![FLUTTER](http://deeziner.com/wp-content/uploads/2016/03/desert_nights_by_maria_shanina_free.png)
 # FLUTTER
 ### [Go Footer](#footer)
+*****
+### FLUTTER
+*****
 - **[1.Setup for MacOS](#1-setup-for-macos)**
 - **[2.Config for Android Studio](#2-config-for-android-studio)**
 - **[3.Android studio not load device](#3-android-studio-not-load-device)**
@@ -38,6 +41,17 @@
 - **[12.ERRORS](#12-errors)**
      - **1. Error when install new package**
 - **[13.Create splash screen](#13-create-splash-screen)**
+- **[14.Add Google map](#14-add-google-map)**
+
+*****
+### DART
+*****
+- **[1.Class in dart](#1-class-in-dart)**
+     - **1. Multiple Constructor**
+     - **2. Static Function**
+     - **3. Setter/Getter**
+     - **4. Inherit**
+
 ***
 ***
 ## 1. Setup for MacOS
@@ -596,6 +610,107 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+```
+
+## 14. Add Google map
+```dart
+
+```
+
+# DART
+## 1. Class in dart
+### - **1. Multiple Constructor**
+```dart
+Class Sample {
+  var price;
+  var quantity;
+  String manufacture;
+ 
+  Sample() {
+    ...
+  }
+
+  Sample.test1(var price, {int quantity:0}) {
+    this.price       = price;
+    this.quantity    = quantity;
+    this.manufacture = 'Apple';
+  } 
+
+  Sample.test2(var price){
+     this.price = price;
+     this.quantity = 100;
+  }
+}
+```
+```dart
+// HOW TO USE
+final Sample sample = Sample.test1(700, quantity: 2);
+```
+
+### - **2.Static function**
+```dart
+class Product {
+  // ...
+  static showListStore() {
+    print('Store 1 ...');
+    print('Store 2 ...');
+  }
+  // ...
+}
+```
+**NOTED : static function is part of Class not Class's Object. So we call static function by Class not by Object of Class**
+```dart
+// HOW TO USE 
+Product.showListStore();
+```
+
+### - **3.Setter/Getter**
+```dart
+class Product {
+  String name;
+
+  get nameProduct => this.name;
+
+  set nameProduct(name) => this.name = name;
+}
+```
+```dart
+// HOW TO USE
+
+product.nameProduct = "Galaxy S6";      //Call Setter - nameProduct
+var info = product.nameProduct;         //Call Getter
+```
+
+### - **4. Inherit**
+```dart
+class Product {
+  String name;
+  var quantity;
+  var price;
+
+  Product(price, {int quantity: 0}) {
+    this.price = price;
+    this.quantity = quantity;
+  }
+
+  get nameProduct => this.name;
+
+  set nameProduct(name) => this.name = name;
+}
+
+class Table extends Product {
+  var width;
+  var height;
+
+  Table(var price) : super(price, quantity: 1) {
+    this.name = 'Table';
+  }
+}
+super : Call construct of Parent's Class
+
+super using as this.
+- this use for current class
+- super use for parent class
 ```
 ***
 ***
