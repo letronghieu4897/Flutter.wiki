@@ -37,6 +37,7 @@
 - **[11.Banner Slider](#11-banner-slider)**
 - **[12.ERRORS](#12-errors)**
      - **1. Error when install new package**
+- **[13.Create splash screen](#13-create-splash-screen)**
 ***
 ***
 ## 1. Setup for MacOS
@@ -522,6 +523,79 @@ flutter update-packages
 cd flutter/examples/flutter_gallery
 flutter run
 flutter upgrade
+```
+
+## 13. Create splash screen
+```dart
+import 'dart:async'; // IMPORT FOR Timer.
+
+class SplashScreen extends StatefulWidget {
+  @override
+  _SplashScreenInit createState() => _SplashScreenInit();
+}
+
+class _SplashScreenInit extends State<SplashScreen> {
+  @override
+  void initState() {
+    super.initState();
+    startTime();
+  }
+
+  startTime() async {
+    var _duration = new Duration(seconds: 3);
+    return new Timer(_duration, navigationPage);
+  }
+
+  void navigationPage() {
+    Navigator.of(context).pushReplacementNamed('/HomeScreen');
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      alignment: Alignment.center,
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: <Widget>[
+          Image(
+            image: AssetImage('images/fox.png'),
+            width: 200,
+          ),
+          Padding(
+            padding: EdgeInsets.only(top: 20),
+          ),
+          Text(
+            "Cáo Mọi",
+            style: TextStyle(
+              fontSize: 30,
+              fontWeight: FontWeight.bold,
+              color: Colors.white,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+void main() => runApp(MyApp());
+
+class MyApp extends StatelessWidget {
+  // This widget is the root of your application.
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Flutter Demo',
+      home: new SplashScreen(),
+      routes: <String, WidgetBuilder>{
+        '/HomeScreen': (BuildContext context) =>
+            MyHomePage(title: 'Hospitalsbox'),
+      },
+    );
+  }
+}
 ```
 ***
 ***
