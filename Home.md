@@ -52,6 +52,11 @@
      - **3. Setter/Getter**
      - **4. Inherit**
      - **5. Override operator**
+     - **6. Abstract Class**
+     - **7. Interface**
+     - **8. Mixin**
+     - **9. Object Class**
+     - **10. Cascade ..**
 
 ***
 ***
@@ -721,6 +726,48 @@ Product operator + (Product p) => new Product(this.quantity + p.quantity);
 
 // Set meaning of Operator when we plus Product with Product object
 ```
-### [Go Header](#flutter)
+### - **6. Abstract Class**
+### - **7. Interface**
+### - **8. Mixin**
+**Using Minxin when you don't want extend, just want merge code**
+```dart
+// Declare using 'mixin' and use it to merge code use 'with'
 
+mixin M {
+  var var1 = null;
+  showSomething()
+  {
+    print('Print message ...');
+  }
+}
+
+class C extends B with M {
+  @override
+  String name;
+
+  @override
+  void displayInfomation() {
+   }
+}
+```
+
+### - **9. Object Class**
+**As default all Class, Function ...  are extends from Object Class so we have some common things**
+```dart
+- hashCode : Attribute contain hash code of Object
+- toString() : Return string describe Object
+- == : Compare two Object base on hashCode.
+```
+### - **10. Cascade ..**
+```dart
+  var table = new Table(1);
+  table
+  ..calulateTotal()     //It's mean table.calulateTotal();
+  ..length=100          // table.length=100;
+  ..name='Abc'
+  ..quantity=100
+  ..showTotal();
+```
+
+### [Go Header](#flutter)
 # Footer
