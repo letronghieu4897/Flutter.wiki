@@ -40,6 +40,7 @@
 - **[11.Banner Slider](#11-banner-slider)**
 - **[12.ERRORS](#12-errors)**
      - **1. Error when install new package**
+     - **2. Error XCode build fail**
 - **[13.Create splash screen](#13-create-splash-screen)**
 - **[14.Add Google map](#14-add-google-map)**
 
@@ -544,6 +545,13 @@ cd flutter/examples/flutter_gallery
 flutter run
 flutter upgrade
 ```
+### 2. Error XCode build fail
+```dart
+Remove folder build\ 
+
+THEN re-build project
+```
+
 
 ## 13. Create splash screen
 ```dart
