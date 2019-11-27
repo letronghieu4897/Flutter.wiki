@@ -42,7 +42,7 @@
      - **1. Error when install new package**
      - **2. Error XCode build fail**
 - **[13.Create splash screen](#13-create-splash-screen)**
-- **[14.Add Google map](#14-add-google-map)**
+- **[14.ListView](#14-listview)**
 
 *****
 ### DART
@@ -626,8 +626,56 @@ class MyApp extends StatelessWidget {
 }
 ```
 
-## 14. Add Google map
+## 14. ListView
 ```dart
+import 'package:flutter/material.dart';
+
+class CategorySelector extends StatefulWidget {
+  @override
+  _CategorySelectState createState() => _CategorySelectState();
+}
+
+class _CategorySelectState extends State<CategorySelector> {
+  int selectedIndex = 0;
+  final List<String> categories = ["Messages", "Online", "Groups", "Request"];
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      height: 90,
+      color: Colors.red,
+      child: ListView.builder( . < = = = = = = = = = = = = = = = = = = = = = = = = = = = = = =
+        scrollDirection: Axis.horizontal, // Horizontal Scroll.
+        itemCount: categories.length,
+        itemBuilder: (BuildContext context, int index) {
+          return GestureDetector(
+            onTap: () {
+              setState(() {
+                selectedIndex = index;
+              });
+            },
+            child: Padding(
+              padding: EdgeInsets.symmetric(
+                vertical: 30,
+                horizontal: 20,
+              ),
+              child: Text(
+                categories[index],
+                style: TextStyle(
+                  color: index == selectedIndex
+                      ? Colors.amberAccent
+                      : Colors.white,
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
 
 ```
 
