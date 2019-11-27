@@ -676,8 +676,14 @@ class _CategorySelectState extends State<CategorySelector> {
     );
   }
 }
-
 ```
+```dart
+scrollDirection: Axis.horizontal,                    // Scroll left to right.
+itemCount: favorites.length,                         // As number of item in loop.
+itemBuilder: (BuildContext context, int index) {     // Return a Widget.
+              return Widget()
+
+}
 
 # DART
 ## 1. Class in dart
