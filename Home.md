@@ -43,6 +43,7 @@
      - **2. Error XCode build fail**
 - **[13.Create splash screen](#13-create-splash-screen)**
 - **[14.ListView](#14-listview)**
+- **[15.Dot dot dot for text](#15-dot-dot-dot-for-text)**
 
 *****
 ### DART
@@ -684,6 +685,22 @@ itemBuilder: (BuildContext context, int index) {     // Return a Widget.
               return Widget()
 
 }
+
+## 15. Dot dot dot for text
+```dart
+Container(
+  width: MediaQuery.of(context).size.width * 0.45, = = = = = = = = = = = = = = = =
+  child: Text(
+    "Hello Hello Hello Hello Hello Hello",
+    style: TextStyle(
+      fontSize: 16,
+      fontWeight: FontWeight.bold,
+      color: Colors.black,
+    ),
+    overflow: TextOverflow.ellipsis,   = = = = = = = = = = = = = = = =
+  ),
+),
+```
 
 # DART
 ## 1. Class in dart
