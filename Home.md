@@ -44,6 +44,7 @@
 - **[13.Create splash screen](#13-create-splash-screen)**
 - **[14.ListView](#14-listview)**
 - **[15.Dot dot dot for text](#15-dot-dot-dot-for-text)**
+- **[16.Navigator change screen page route](#16-navigator-change-screen-page-route)**
 
 *****
 ### DART
@@ -700,6 +701,27 @@ Container(
     overflow: TextOverflow.ellipsis,   = = = = = = = = = = = = = = = =
   ),
 ),
+```
+
+## 16. Navigator change screen page route
+```dart
+GestureDetector(
+  onTap: () => Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (_) => Chat(user: chats[index].sender)), // Change to screen Chat.
+),
+
+BACK SCREEN 
+
+leading: IconButton(
+  icon: Icon(
+    Icons.arrow_back_ios,
+  ),
+  iconSize: 30.0,
+  color: Colors.white,
+  onPressed: () => Navigator.pop(context),
+),1. 
 ```
 
 # DART
