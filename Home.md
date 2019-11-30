@@ -556,14 +556,15 @@ class _BannerSliderState extends State<BannerSlider> {
     return CarouselSlider(
       height: 150.0,
       initialPage: 0,
-      enlargeCenterPage: true,
-      autoPlay: false,
+      enlargeCenterPage: false,
+      autoPlay: true,
       reverse: false,
       enableInfiniteScroll: true,
-      autoPlayInterval: Duration(seconds: 10),
-      autoPlayAnimationDuration: Duration(milliseconds: 6000),
-      pauseAutoPlayOnTouch: Duration(seconds: 50),
+      autoPlayInterval: Duration(seconds: 3),
+      autoPlayAnimationDuration: Duration(milliseconds: 1000),
+      pauseAutoPlayOnTouch: Duration(seconds: 10),
       scrollDirection: Axis.horizontal,
+      viewportFraction: 0.92,
       onPageChanged: (index) {
         setState(() {
           _current = index;
@@ -576,11 +577,14 @@ class _BannerSliderState extends State<BannerSlider> {
               width: MediaQuery.of(context).size.width,
               margin: EdgeInsets.symmetric(horizontal: 5.0),
               decoration: BoxDecoration(
-                color: Colors.green,
+                color: Colors.transparent,
               ),
-              child: Image.network(
-                imgUrl,
-                fit: BoxFit.fill,
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(5.0),
+                child: Image.network(
+                  imgUrl,
+                  fit: BoxFit.fill,
+                ),
               ),
             );
           },
@@ -589,7 +593,6 @@ class _BannerSliderState extends State<BannerSlider> {
     );
   }
 }
-
 ```
 
 ## 12. Errors
